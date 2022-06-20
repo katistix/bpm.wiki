@@ -3,7 +3,7 @@ bpm is a minimalist code package manager. You can think of it like a tool to dow
 
 ## It can run anything!
 
-By design, bpm **does not** include any compilers, libraries, modules, packages or other tools necessary for running the *boxes*. But by installing a box, bpm can install it's required dependencies too, for more information Learn more about boxinstall files.
+By design, bpm **does not** include any compilers, libraries, modules, packages or other tools necessary for running the [*boxes*](## What is a box?). But by installing a box, bpm can install it's required dependencies too, for more information Learn more about boxinstall files.
 
 ## What is a box?
 A box is, simply put, just a named folder, it contains a *box_config.json* file and a *boxfiles* file. Some boxes may also contain a *boxinstall* file. Besides that, a box contains all the files you usually have in a project.

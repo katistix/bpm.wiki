@@ -15,9 +15,9 @@ This is a required file! It tells your bpm installation usefull information like
 This is the structure of a *box_config.json* file
 ```json
 {
-	"version": "0.0.1", // Current version of the box
+	"version": "0.0.1",
 	"description": "This is my box :)",
-	"run": "node index.js" // This is the command that starts your script/app
+	"run": "node index.js"
 }
 ```
 
